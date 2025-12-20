@@ -3,7 +3,7 @@
 
 - Built with `React context, Custom hooks, React-Bootstrap & localstorage`
 <h3>
-<h2><a href="https://yeshwanth-kr.github.io/budget-tracker/">Project Link: yeshwanth-kr.github.io/budget-tracker/</a></h2>
+<h2><a href="https://budget.yeshwanth.online/">Project Link: yeshwanth-kr.github.io/budget-tracker/</a></h2>
   
 <img width="100%" alt="GIF" src="/src/budget-tracker_Demo.gif" />
 
