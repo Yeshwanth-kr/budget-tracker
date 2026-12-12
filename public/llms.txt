@@ -2,11 +2,11 @@
 
 > Client-side personal budget and expense tracking web application built with React, custom LocalStorage hooks, and Context API — developed by V Yeshwanth Krishna.
 
-## Application Overview
-- **Live URL:** https://budget.yeshwanth.net/
-- **Source Repository:** https://github.com/Yeshwanth-kr/budget-tracker
-- **Author:** V Yeshwanth Krishna (https://yeshwanth.net/)
-- **Architecture:** 100% client-side Single Page Application (SPA) with zero external database; all budget and expense records persist locally in browser `localStorage`.
+## Application Links
+- [Budget Tracker Web App](https://budget.yeshwanth.net/): Live client-side personal finance and expense tracking application.
+- [GitHub Source Repository](https://github.com/Yeshwanth-kr/budget-tracker): Complete React and Vite source code, documentation, and issue tracker.
+- [Developer Portfolio](https://yeshwanth.net/): Portfolio and engineering profile of V Yeshwanth Krishna.
+- [XML Sitemap](https://budget.yeshwanth.net/sitemap.xml): Search engine sitemap for Budget Tracker.
 
 ## Core Features
 - **Category Budgets:** Create custom spending categories with maximum spending limits and visual progress indicators.
