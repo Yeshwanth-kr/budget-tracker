@@ -1,64 +1,113 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>Budget Tracker — Personal Expense &amp; Income Manager</title>
-        <meta
-            name="description"
-            content="Track daily expenses, manage income categories, and monitor your personal budget balance with a fast, browser-based budget tracker."
-        />
-        <meta name="author" content="V Yeshwanth Krishna" />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://budget.yeshwanth.net/" />
-        <meta name="theme-color" content="#0f172a" />
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Budget Tracker — Personal Expense &amp; Budget Manager</title>
+    <meta
+      name="description"
+      content="Track daily expenses, set category spending limits, and monitor your personal budget balance in real time with a fast, privacy-first browser budget tracker."
+    />
+    <meta name="author" content="V Yeshwanth Krishna" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#0d6efd" />
+    <link rel="canonical" href="https://budget.yeshwanth.net/" />
 
-        <!-- Open Graph -->
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://budget.yeshwanth.net/" />
-        <meta
-            property="og:title"
-            content="Budget Tracker — Personal Expense &amp; Income Manager"
-        />
-        <meta
-            property="og:description"
-            content="Track daily expenses, manage income categories, and monitor your personal budget balance in real time."
-        />
+    <!-- Favicon -->
+    <link rel="icon" href="/favicon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="/favicon.png" />
 
-        <!-- Twitter Card -->
-        <meta name="twitter:card" content="summary" />
-        <meta
-            name="twitter:title"
-            content="Budget Tracker — Personal Expense &amp; Income Manager"
-        />
-        <meta
-            name="twitter:description"
-            content="Simple, browser-based personal expense and income tracker."
-        />
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Budget Tracker" />
+    <meta property="og:url" content="https://budget.yeshwanth.net/" />
+    <meta
+      property="og:title"
+      content="Budget Tracker — Personal Expense &amp; Budget Manager"
+    />
+    <meta
+      property="og:description"
+      content="Create custom category budgets, log daily expenses, and monitor spending limits locally in your browser."
+    />
+    <meta
+      property="og:image"
+      content="https://yeshwanth.net/assets/img/budget/budget-1100.webp"
+    />
+    <meta property="og:image:type" content="image/webp" />
+    <meta
+      property="og:image:alt"
+      content="Budget Tracker web application dashboard preview"
+    />
 
-        <!-- Icon -->
-        <link rel="icon" href="/src/favicon.png" />
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:creator" content="@yeshwanth__kr" />
+    <meta
+      name="twitter:title"
+      content="Budget Tracker — Personal Expense &amp; Budget Manager"
+    />
+    <meta
+      name="twitter:description"
+      content="Privacy-first, client-side personal budget and expense tracker built with React."
+    />
+    <meta
+      name="twitter:image"
+      content="https://yeshwanth.net/assets/img/budget/budget-1100.webp"
+    />
 
-        <!-- Structured Data -->
-        <script type="application/ld+json">
-            {
-                "@context": "https://schema.org",
-                "@type": "WebApplication",
-                "name": "Budget Tracker",
-                "url": "https://budget.yeshwanth.net/",
-                "description": "Browser-based personal finance and expense tracking web application.",
-                "applicationCategory": "FinanceApplication",
-                "operatingSystem": "Any",
-                "author": {
-                    "@type": "Person",
-                    "name": "V Yeshwanth Krishna",
-                    "url": "https://yeshwanth.net/"
-                }
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebApplication",
+            "@id": "https://budget.yeshwanth.net/#app",
+            "name": "Budget Tracker",
+            "url": "https://budget.yeshwanth.net/",
+            "description": "Client-side personal finance and expense tracking web application with category spending limits and LocalStorage persistence.",
+            "applicationCategory": "FinanceApplication",
+            "operatingSystem": "Web Browser",
+            "browserRequirements": "Requires JavaScript and LocalStorage",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "featureList": [
+              "Create custom budget categories with spending limits",
+              "Log itemized expenses by category or uncategorized bucket",
+              "Visual spending progress bars and threshold indicators",
+              "Offline-first browser LocalStorage persistence"
+            ],
+            "author": {
+              "@type": "Person",
+              "@id": "https://yeshwanth.net/#person",
+              "name": "V Yeshwanth Krishna",
+              "url": "https://yeshwanth.net/"
             }
-        </script>
-    </head>
-    <body>
-        <div id="root"></div>
-        <script type="module" src="/src/main.jsx"></script>
-    </body>
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root">
+      <!-- Semantic fallback for non-JS crawlers & AI agents (replaced on React mount) -->
+      <main>
+        <h1>Budget Tracker — Personal Expense &amp; Budget Manager</h1>
+        <p>
+          Create category spending limits, log itemized daily expenses, and track your
+          total budget balance locally in your browser with zero external servers.
+        </p>
+      </main>
+    </div>
+    <noscript>
+      <p>
+        Please enable JavaScript in your browser to use the interactive Budget Tracker
+        application.
+      </p>
+    </noscript>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
 </html>

@@ -13,7 +13,7 @@ Budget Tracker is a lightweight, client-side personal finance application built 
 
 ## 🎥 Demo
 
-![Budget Tracker Demo](./src/budget-tracker_Demo.gif)
+![Budget Tracker Demo](./docs/budget-tracker_Demo.gif)
 
 ---
 

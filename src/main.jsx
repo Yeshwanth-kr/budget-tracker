@@ -1,13 +1,12 @@
-import React from 'react';
-import ReactDOM from 'react-dom';
-import App from './App';
-import { BudgetsProvider } from './context/BudgetsContext';
+import { StrictMode } from 'react';
+import { createRoot } from 'react-dom/client';
+import App from './App.jsx';
+import { BudgetsProvider } from './context/BudgetsContext.jsx';
 
-ReactDOM.render(
-    <React.StrictMode>
-        <BudgetsProvider>
-            <App />
-        </BudgetsProvider>
-    </React.StrictMode>,
-    document.getElementById('root')
+createRoot(document.getElementById('root')).render(
+  <StrictMode>
+    <BudgetsProvider>
+      <App />
+    </BudgetsProvider>
+  </StrictMode>
 );

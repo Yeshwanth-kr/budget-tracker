@@ -1,0 +1,15 @@
+# Budget Tracker
+
+> Client-side personal budget and expense tracking web application built with React, custom LocalStorage hooks, and Context API — developed by V Yeshwanth Krishna.
+
+## Application Overview
+- **Live URL:** https://budget.yeshwanth.net/
+- **Source Repository:** https://github.com/Yeshwanth-kr/budget-tracker
+- **Author:** V Yeshwanth Krishna (https://yeshwanth.net/)
+- **Architecture:** 100% client-side Single Page Application (SPA) with zero external database; all budget and expense records persist locally in browser `localStorage`.
+
+## Core Features
+- **Category Budgets:** Create custom spending categories with maximum spending limits and visual progress indicators.
+- **Expense Logging:** Add itemized expenses with descriptions and amounts assigned to specific categories or an automatic "Uncategorized" bucket.
+- **Expense Inspection & Cleanup:** View itemized expenses per category, delete individual entries, or remove entire budget categories safely.
+- **Total Budget Summary:** Real-time aggregated overview comparing total spending against combined budget limits.
