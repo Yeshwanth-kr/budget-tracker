@@ -1,36 +1,16 @@
 {
-  "$schema": "https://ard.example.org/schema/v1.json",
-  "version": "1.0.0",
-  "name": "Budget Tracker",
-  "description": "Client-side personal budget and expense tracking web application built with React and LocalStorage.",
-  "url": "https://budget.yeshwanth.net/",
-  "author": {
-    "name": "V Yeshwanth Krishna",
-    "url": "https://yeshwanth.net/"
-  },
-  "resources": [
+  "entries": [
     {
-      "name": "Main Application",
-      "type": "webpage",
-      "url": "https://budget.yeshwanth.net/",
-      "description": "Interactive budget dashboard for creating categories, logging expenses, and tracking spending limits."
-    },
-    {
-      "name": "LLMs Documentation",
-      "type": "documentation",
+      "@context": "https://agenticresourcediscovery.org/context/v1",
+      "identifier": "urn:air:budget.yeshwanth.net:documentation:llms",
+      "displayName": "Budget Tracker Agent Documentation",
+      "type": "text/markdown",
       "url": "https://budget.yeshwanth.net/llms.txt",
-      "mediaType": "text/markdown"
-    },
-    {
-      "name": "Sitemap",
-      "type": "sitemap",
-      "url": "https://budget.yeshwanth.net/sitemap.xml",
-      "mediaType": "application/xml"
-    },
-    {
-      "name": "Source Code",
-      "type": "repository",
-      "url": "https://github.com/Yeshwanth-kr/budget-tracker"
+      "representativeQueries": [
+        "What features does Budget Tracker support?",
+        "How does Budget Tracker store personal expense data?",
+        "Summarize the Budget Tracker web application"
+      ]
     }
   ]
 }
